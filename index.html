@@ -1,274 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Rohith K Kanchan | Digital Marketing Freelancer</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090a09">
+<title>Rohith K Kanchan | Founder of RohithXMedia</title>
+<meta name="description" content="Rohith K Kanchan, founder of RohithXMedia in Udupi. Explore selected social media, design and website projects or contact Rohith directly.">
 <style>
-:root { --ink:#191b1c; --muted:#686967; --paper:#f7f6f2; --surface:#fff; --line:#e6e3dc; --accent:#cf5c36; }
-* { margin:0; padding:0; box-sizing:border-box; font-family:Poppins,sans-serif; scroll-behavior:smooth; }
-body { background:var(--paper); color:var(--ink); overflow-x:hidden; line-height:1.7; }
-nav { position:fixed; inset:0 0 auto; width:100%; height:74px; padding:0 clamp(20px,5vw,72px); display:flex; justify-content:space-between; align-items:center; background:rgba(247,246,242,.88); border-bottom:1px solid var(--line); backdrop-filter:blur(14px); z-index:999; }
-nav b { font-size:14px; letter-spacing:.18em; }
-.nav-links { display:flex; align-items:center; gap:26px; }
-.nav-links a { color:var(--ink); text-decoration:none; font-size:11px; font-weight:600; letter-spacing:.09em; text-transform:uppercase; }
-.nav-links a:hover { color:var(--accent); }
-.menu-toggle { display:none; flex-direction:column; gap:5px; cursor:pointer; }
-.menu-toggle span { display:block; height:1px; width:24px; background:var(--ink); }
-.hero { min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:130px 20px 80px; }
-.hero img { width:118px; height:118px; border-radius:50%; object-fit:cover; margin-bottom:27px; border:1px solid var(--line); filter:grayscale(10%); }
-.hero h1 { max-width:850px; font-size:clamp(38px,6vw,72px); font-weight:600; letter-spacing:-.055em; line-height:1.05; }
-.hero p { max-width:610px; margin-top:22px; color:var(--muted); font-size:15px; }
-.btn { margin-top:30px; padding:13px 24px; border:1px solid var(--ink); background:var(--ink); color:#fff; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; text-decoration:none; display:inline-block; transition:background .25s,color .25s,transform .25s; }
-.btn:hover { background:transparent; color:var(--ink); transform:translateY(-2px); }
-section { padding:96px 24px; max-width:1180px; margin:auto; }
-.section-title { text-align:center; font-size:clamp(28px,3.2vw,42px); letter-spacing:-.045em; font-weight:600; line-height:1.2; margin-bottom:45px; }
-.glass { background:var(--surface); border:1px solid var(--line); border-radius:0; box-shadow:none; transition:transform .25s,box-shadow .25s,border-color .25s; }
-.glass:hover { border-color:#c7c2b8; box-shadow:0 16px 36px rgba(28,27,23,.07); transform:translateY(-4px); }
-.skills { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
-.skill { padding:20px 14px; text-align:center; font-size:13px; font-weight:500; }
-.social-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; max-width:720px; margin:auto; }
-.social-card { color:var(--ink); text-align:left; text-decoration:none; padding:12px; }
-.social-card img { display:block; width:100%; height:220px; object-fit:cover; margin-bottom:13px; filter:saturate(.88); }
-.social-card p, .website-card p { font-size:12px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; }
-.poster-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
-.poster-grid img { display:block; width:100%; border:1px solid var(--line); transition:transform .35s,box-shadow .35s; }
-.poster-grid img:hover { box-shadow:0 18px 34px rgba(28,27,23,.13); transform:translateY(-5px); }
-.website-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; max-width:500px; margin:auto; }
-.website-card { color:var(--ink); text-align:center; text-decoration:none; padding:30px; }
-.website-card img { width:76px; height:76px; object-fit:cover; border-radius:50%; margin-bottom:15px; }
-.insight-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
-.insight-grid img { display:block; width:100%; border:1px solid var(--line); }
-.meta-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
-.meta-box { padding:30px 15px; color:var(--ink); text-align:center; font-size:clamp(15px,2vw,20px); font-weight:600; }
-.meta-box br + * { color:var(--muted); }
-.contact { text-align:center; max-width:580px; margin:auto; }
-.contact p { color:var(--muted); }
-.contact .btn + br + .btn { margin-left:8px; }
-.whatsapp { position:fixed; right:22px; bottom:22px; width:48px; height:48px; display:grid; place-items:center; background:var(--ink); color:#fff; text-decoration:none; font-size:19px; border:1px solid var(--ink); border-radius:50%; z-index:10; transition:transform .2s,background .2s; }
-.whatsapp:hover { background:var(--accent); border-color:var(--accent); transform:translateY(-3px); }
-@media(min-width:768px) { .skills { grid-template-columns:repeat(4,1fr); } .poster-grid { grid-template-columns:repeat(3,1fr); } .insight-grid { grid-template-columns:repeat(3,1fr); } }
-@media(max-width:767px) { .menu-toggle { display:flex; } .nav-links { position:absolute; top:74px; right:16px; width:210px; padding:16px 20px; display:none; flex-direction:column; align-items:flex-start; gap:16px; background:var(--surface); border:1px solid var(--line); box-shadow:0 18px 35px rgba(28,27,23,.11); } .nav-links.show { display:flex; } .hero { min-height:88vh; } section { padding:72px 20px; } .meta-grid { grid-template-columns:1fr; } }
-
-
-/* RohithXMedia visual theme. Existing markup, URLs and behaviour are preserved. */
-:root {
-  color-scheme:dark;
-  --ink:#FFFFFF;
-  --muted:#B8B8B8;
-  --paper:#050505;
-  --surface:#151515;
-  --line:#292929;
-  --accent:#C6FF00;
-  --accent-hover:#A8E600;
-  --secondary:#101010;
-  --quiet:#777777;
-}
-body { background:var(--paper); -webkit-font-smoothing:antialiased; }
-::selection { background:var(--accent); color:var(--paper); }
-nav { background:rgba(5,5,5,.92); box-shadow:0 8px 32px rgba(0,0,0,.25); }
-nav b { color:var(--ink); letter-spacing:.2em; }
-nav b::after { content:""; display:inline-block; width:7px; height:7px; margin-left:10px; background:var(--accent); transform:skew(-20deg); box-shadow:0 0 16px rgba(198,255,0,.3); }
-.nav-links a { position:relative; padding:9px 0; transition:color .25s; }
-.nav-links a::after { content:""; position:absolute; bottom:2px; left:0; width:100%; height:2px; background:var(--accent); transform:scaleX(0); transform-origin:left; transition:transform .25s; }
-.nav-links a:hover::after, .nav-links a:focus-visible::after,
-.nav-links a[aria-current="page"]::after { transform:scaleX(1); }
-.nav-links a[aria-current="page"] { color:var(--accent); }
-.menu-toggle { padding:12px; margin-right:-12px; }
-.menu-toggle span { background:var(--accent); }
-.hero {
-  position:relative;
-  isolation:isolate;
-  background:radial-gradient(ellipse at 50% 35%,rgba(198,255,0,.075),transparent 58%),
-    linear-gradient(135deg,var(--secondary),var(--paper) 65%);
-  border-bottom:1px solid var(--line);
-}
-.hero::before { content:""; position:absolute; z-index:-1; pointer-events:none; top:21%; right:9%; width:clamp(45px,12vw,150px); height:clamp(90px,24vw,290px); border-right:1px solid rgba(198,255,0,.18); border-top:1px solid rgba(198,255,0,.18); transform:skew(-24deg); }
-.hero img { border:2px solid var(--line); box-shadow:0 0 0 7px rgba(198,255,0,.035),0 12px 40px rgba(0,0,0,.4); }
-.hero h1 { color:var(--ink); text-wrap:balance; }
-.hero h1::after { content:""; display:block; width:64px; height:3px; margin:26px auto 0; background:var(--accent); box-shadow:0 0 20px rgba(198,255,0,.25); }
-.hero p { line-height:1.85; }
-.btn {
-  border-color:var(--accent); border-radius:8px; background:var(--accent);
-  color:var(--paper); min-height:46px; line-height:1.7;
-  box-shadow:0 4px 20px rgba(198,255,0,.06);
-  transition:background .25s,color .25s,transform .25s,box-shadow .25s,border-color .25s;
-}
-.btn:hover { background:var(--accent-hover); color:var(--paper); border-color:var(--accent-hover); box-shadow:0 6px 26px rgba(198,255,0,.18); }
-#posters .btn, .contact .btn + br + .btn { background:transparent; color:var(--ink); border-color:var(--accent); }
-#posters .btn:hover, .contact .btn + br + .btn:hover { background:rgba(198,255,0,.08); color:var(--accent); box-shadow:0 6px 26px rgba(198,255,0,.12); }
-section { scroll-margin-top:90px; }
-section:not(.hero) { border-bottom:1px solid var(--line); }
-#skills { background:var(--secondary); }
-.section-title { color:var(--ink); text-wrap:balance; }
-.section-title::after { content:""; display:block; width:38px; height:2px; margin:18px auto 0; background:var(--accent); }
-.glass { border-radius:14px; background:linear-gradient(145deg,#191919,var(--surface)); box-shadow:0 8px 24px rgba(0,0,0,.14); }
-.glass:hover { border-color:rgba(198,255,0,.55); box-shadow:0 16px 36px rgba(0,0,0,.32),0 0 24px rgba(198,255,0,.045); }
-.skill { color:var(--ink); }
-.skill::before { content:""; display:block; width:16px; height:2px; margin:0 auto 14px; background:var(--accent); transform:skew(-25deg); }
-.social-card { padding:14px; }
-.social-card img { border-radius:8px; }
-.social-card p { padding:3px 2px 5px; color:var(--accent); }
-.poster-grid img, .insight-grid img { border-radius:10px; background:var(--secondary); }
-.poster-grid img:hover { border-color:var(--accent); box-shadow:0 18px 34px rgba(0,0,0,.35),0 0 24px rgba(198,255,0,.07); }
-.website-card { padding:30px 18px; }
-.website-card img { border:1px solid var(--line); }
-.website-card p { overflow-wrap:anywhere; }
-.meta-box { color:var(--accent); padding:34px 15px; }
-#contact { background:radial-gradient(ellipse at 50% 100%,rgba(198,255,0,.05),transparent 65%); border-bottom:0; }
-.contact .btn + br + .btn { margin-left:0; }
-.whatsapp { background:var(--accent); color:var(--paper); border-color:var(--accent); box-shadow:0 6px 26px rgba(0,0,0,.5),0 0 20px rgba(198,255,0,.12); }
-.whatsapp:hover { background:var(--accent-hover); border-color:var(--accent-hover); }
-a:focus-visible, .menu-toggle:focus-visible { outline:2px solid var(--accent); outline-offset:5px; }
-@media(max-width:767px) {
-  .nav-links { background:rgba(16,16,16,.98); border-radius:12px; box-shadow:0 18px 35px rgba(0,0,0,.5); }
-  .nav-links a { width:100%; }
-  .social-card img { height:clamp(125px,28vw,220px); }
-  .social-card { padding:10px; }
-  .hero::before { right:8%; opacity:.5; }
-}
-@media(max-width:380px) {
-  .social-grid { gap:12px; }
-  .website-card { padding:24px 10px; }
-  .skill { padding:18px 10px; overflow-wrap:anywhere; }
-}
-
-
-/* Anchor destinations supply active navigation styling without new scripts. */
-body:has(#skills:target) a[href="#skills"],
-body:has(#dashboards:target) a[href="#dashboards"],
-body:has(#posters:target) a[href="#posters"],
-body:has(#websites:target) a[href="#websites"],
-body:has(#contact:target) .nav-links a[href="#contact"] { color:var(--accent); }
-body:has(#skills:target) .nav-links a[href="#skills"]::after,
-body:has(#dashboards:target) .nav-links a[href="#dashboards"]::after,
-body:has(#posters:target) .nav-links a[href="#posters"]::after,
-body:has(#websites:target) .nav-links a[href="#websites"]::after,
-body:has(#contact:target) .nav-links a[href="#contact"]::after { transform:scaleX(1); }
-
+*{box-sizing:border-box}
+:root{color-scheme:dark;--lime:#c6ff00;--line:#2d302d}
+body{margin:0;background:radial-gradient(ellipse 520px 310px at 50% 0%,#1b220e,transparent),#090a09;color:#fafbf8;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{max-width:610px;width:100%;margin:auto;padding:clamp(30px,7vh,76px) clamp(20px,5vw,38px) calc(24px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;gap:19px}
+img{width:clamp(72px,19vw,100px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:1px solid #ffffff30;background:#171817}
+h1,h2,p{margin:0}
+h1{font-size:clamp(25px,6vw,40px);line-height:1.06;letter-spacing:-.05em;text-wrap:balance}
+.role{font-size:14px;margin-top:8px;color:#cacdc5}
+.role strong{color:var(--lime);font-weight:600}
+.intro{color:#ced0c9;margin:24px 0;font-size:clamp(16px,3.6vw,19px);max-width:46ch}
+a{color:inherit;text-decoration:none;transition:color .2s,transform .2s,box-shadow .2s}
+a:focus-visible{outline:3px solid white;outline-offset:4px}
+a:active{transform:scale(.975)}
+.visit,.work a,footer a{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.visit{background:var(--lime);color:#0b0d06;font-size:17px;font-weight:700;letter-spacing:-.025em;border-radius:12px;padding:16px 20px}
+svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7}
+.visit svg{width:23px;height:23px}
+h2{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#a5a89f;margin:33px 0 11px}
+.work a{border-top:1px solid var(--line);padding:15px 0;font-weight:600;letter-spacing:-.015em}
+.work a:last-child{border-bottom:1px solid var(--line)}
+.work small{display:block;color:#acafa7;font-weight:400;font-size:13px;margin-top:2px;letter-spacing:0}
+.work svg{color:#a7aaa1}
+footer{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:17px}
+footer a{font-size:15px;min-height:46px;gap:6px}
+footer svg{color:var(--lime);width:15px}
+@media(hover:hover){.visit:hover{box-shadow:0 0 28px #c6ff0029;transform:translateY(-2px)}.work a:hover,footer a:hover{color:var(--lime)}}
+@media(prefers-reduced-motion:reduce){a{transition:none;transform:none!important}}
 </style>
 </head>
-
 <body>
-
-<nav>
-<b>ROHITH</b>
-<div class="menu-toggle" onclick="toggleMenu()">
-<span></span><span></span><span></span>
-</div>
-<div class="nav-links" id="navLinks">
-<a href="#skills">Skills</a>
-<a href="#dashboards">Social Media</a>
-<a href="#posters">Posters</a>
-<a href="#websites">Websites</a>
-<a href="#contact">Contact</a>
-</div>
-</nav>
-
-<section class="hero">
-<img src="images/aaa.png">
-<h1>Rohith K Kanchan</h1>
-<p>I'm a dedicated social media marketing freelancer with 2 years of experience helping small businesses build strong online presences.</p>
-<a class="btn" href="#contact">Let's Work Together</a>
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol></svg>
+<main>
+<header>
+<img src="images/aaa.png" width="100" height="100" alt="Rohith K Kanchan" fetchpriority="high">
+<div><h1>Rohith K Kanchan</h1><p class="role">Founder of <strong>RohithXMedia</strong></p></div>
+</header>
+<p class="intro" id="skills">I’m based in Udupi. I help small businesses reach customers through social media, video and digital ads.</p>
+<a class="visit" href="https://rohithxmedia.in/?utm_source=personal_portfolio&amp;utm_medium=referral&amp;utm_campaign=founder_profile&amp;utm_content=website">Visit RohithXMedia <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<section class="work" aria-labelledby="work">
+<h2 id="work">Selected work</h2>
+<a id="dashboards" href="https://rohithxmedia.in/?utm_source=personal_portfolio&amp;utm_medium=referral&amp;utm_campaign=founder_profile&amp;utm_content=work#work"><span>Social media &amp; reels<small>Dhoomavathi Retreat, Gayathri Nest and more</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a id="websites" href="https://suvarnahomestayresort.in/"><span>Website design<small>Suvarna Homestay &amp; Resort</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a id="posters" href="https://drive.google.com/drive/folders/1s7J7YT-u9puuM1rDS1cL8JqNTGb6TP3O?usp=sharing"><span>Poster designs<small>View the collection on Google Drive</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </section>
-
-<section id="skills">
-<h2 class="section-title">Core Skills</h2>
-<div class="skills">
-<div class="skill glass">Website Development</div>
-<div class="skill glass">Social Media Marketing</div>
-<div class="skill glass">Meta Ads</div>
-<div class="skill glass">SEO & Google Business</div>
-<div class="skill glass">Video Editing</div>
-<div class="skill glass">Poster Design</div>
-<div class="skill glass">Business Automation</div>
-<div class="skill glass">Content Strategy</div>
-</div>
-</section>
-
-<section id="dashboards">
-<h2 class="section-title">Social Media Management</h2>
-<div class="social-grid">
-<a href="https://www.instagram.com/conceptcarz_udupi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-card glass"><img src="images/cclogo.png"><p>Watch Page</p></a>
-<a href="https://www.instagram.com/troro_india/" class="social-card glass"><img src="images/trorologo.png"><p>Watch Page</p></a>
-  <a href="https://www.instagram.com/dhoomavathiretreat/" class="social-card glass"><img src="images/Dhoomavathi Retreat1.png"><p>Watch Page</p></a>
-  <a href="https://www.instagram.com/gayathri_nest/" class="social-card glass"><img src="images/Gayatri Nest Logo.png"><p>Watch Page</p></a>
-  <a href="https://www.instagram.com/dhoomavathi_construction/" class="social-card glass"><img src="images/construction logo.png"><p>Watch Page</p></a>
-</div>
-</section>
-
-<section id="posters">
-<h2 class="section-title">Poster Design Portfolio</h2>
-<div class="poster-grid">
-<img src="images/1.png">
-<img src="images/10.png">
-<img src="images/11.png">
-<img src="images/12.png">
-<img src="images/13.jpg">
-<img src="images/14.png">
-  
-</div>
-  <div style="text-align:center; margin-top:30px;">
-<a href="https://drive.google.com/drive/folders/1s7J7YT-u9puuM1rDS1cL8JqNTGb6TP3O?usp=sharing" target="_blank" class="btn">
-View All Works
-</a>
-</div>
-</section>
-
-<section id="websites">
-<h2 class="section-title">Website Projects</h2>
-<div class="website-grid">
-<a href="https://suvarnahomestayresort.in/" class="website-card glass">
-<img src="images/suvarna.jpeg">
-<p>Suvarna Homestay</p>
-</a>
-</div>
-</section>
-
-<!-- NEW SECTION -->
-<section>
-<h2 class="section-title">Social Media Insights Proof</h2>
-<div class="insight-grid">
-<img src="images/insight1.jpeg">
-<img src="images/insight2.jpeg">
-<img src="images/insight3.jpeg">
-<img src="images/insight4.jpeg">
-<img src="images/insight5.jpeg">
-<img src="images/insight6.jpeg">
-</div>
-</section>
-
-<!-- NEW SECTION -->
-<section>
-<h2 class="section-title">Meta Ads Performance</h2>
-<div class="meta-grid">
-<div class="meta-box glass">₹50K <br>Ad Spend</br></div>
-<div class="meta-box glass">₹500K+ <br>Revenue Generated</br></div>
-<div class="meta-box glass">10X <br>ROI</br></div>
-</div>
-</section>
-
-<section id="contact">
-<h2 class="section-title">Let's Collaborate</h2>
-<div class="contact">
-<p>Take your social media presence to the next level.</p>
-<a class="btn" href="https://wa.me/919980174039"> WhatsApp</a><br>
-<a class="btn" href="https://www.instagram.com/_.rohith7/">Instagram</a>
-</div>
-</section>
-
-<a class="whatsapp" href="https://wa.me/919980174039">💬</a>
-
-<script>
-function toggleMenu(){
-document.getElementById("navLinks").classList.toggle("show");
-}
-</script>
-
+<footer id="contact">
+<a href="https://wa.me/919980174039">WhatsApp me <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="https://www.instagram.com/_.rohith7/">Instagram <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
+</main>
 </body>
 </html>
